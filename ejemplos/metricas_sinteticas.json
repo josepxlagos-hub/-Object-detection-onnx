@@ -1,0 +1,10 @@
+{
+  "sintetico": true,
+  "nota": "Valores INVENTADOS para demostrar el comparador. No corresponden a ningun modelo ni dataset real.",
+  "modelos": [
+    {"modelo": "demo_grande",   "mAP50_95": 0.52, "mAP50": 0.80, "latencia_ms": 95.0},
+    {"modelo": "demo_mediano",  "mAP50_95": 0.48, "mAP50": 0.77, "latencia_ms": 45.0},
+    {"modelo": "demo_pequeno",  "mAP50_95": 0.41, "mAP50": 0.70, "latencia_ms": 18.0},
+    {"modelo": "demo_ineficiente", "mAP50_95": 0.45, "mAP50": 0.74, "latencia_ms": 60.0}
+  ]
+}

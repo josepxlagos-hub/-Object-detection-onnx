@@ -1,0 +1,56 @@
+# --- Python ---
+__pycache__/
+*.py[cod]
+*$py.class
+*.so
+build/
+dist/
+*.egg-info/
+.eggs/
+pip-wheel-metadata/
+
+# Entornos virtuales
+.venv/
+venv/
+env/
+ENV/
+
+# Pruebas, cobertura y herramientas
+.pytest_cache/
+.coverage
+.coverage.*
+htmlcov/
+.tox/
+.nox/
+.mypy_cache/
+.ruff_cache/
+.ipynb_checkpoints/
+
+# Editores y sistema
+.vscode/
+.idea/
+.DS_Store
+Thumbs.db
+
+# Secretos y configuracion local
+.env
+.env.*
+*.pem
+*.key
+.secrets.baseline
+
+# --- Este repositorio: nunca datos, pesos ni modelos ---
+datos/
+data/
+datasets/
+runs/
+*.onnx
+*.pt
+*.pth
+*.ckpt
+*.safetensors
+*.npz
+*.npy
+*.jpg
+*.jpeg
+*.png
